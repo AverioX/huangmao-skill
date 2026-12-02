@@ -1,0 +1,4 @@
+interface:
+  display_name: "黄毛 · 约会实战顾问"
+  short_description: "先按核心需求比较实际得失，再看情绪是否改变优先级，给出下一步"
+  default_prompt: "用 $huangmao 按我的核心需求和实际得失做判断，再看这次的感受会不会改变选择，告诉我下一步怎么做。"
